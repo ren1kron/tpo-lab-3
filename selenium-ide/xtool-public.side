@@ -1,0 +1,148 @@
+{
+  "id": "f769e56f-7a7f-41bf-94b4-fcc034ce0bd8",
+  "version": "2.0",
+  "name": "xtool-public",
+  "url": "https://xtool.ru",
+  "tests": [
+    {
+      "id": "f2d44cb6-d3a9-47f6-8f9c-bc44fa3dc101",
+      "name": "UC-01 Главная страница",
+      "commands": [
+        {"id": "e0d75e42-5b01-45fb-8ee7-4484038d0101", "comment": "", "command": "open", "target": "/", "targets": [], "value": ""},
+        {"id": "e0d75e42-5b01-45fb-8ee7-4484038d0102", "comment": "", "command": "waitForElementVisible", "target": "xpath=//h1[contains(normalize-space(),'Сервис проверки траста сайтов')]", "targets": [["xpath=//h1[contains(normalize-space(),'Сервис проверки траста сайтов')]", "xpath"]], "value": "15000"},
+        {"id": "e0d75e42-5b01-45fb-8ee7-4484038d0103", "comment": "", "command": "assertText", "target": "xpath=//*[contains(normalize-space(),'Траст сайта')]", "targets": [["xpath=//*[contains(normalize-space(),'Траст сайта')]", "xpath"]], "value": "Траст сайта"},
+        {"id": "e0d75e42-5b01-45fb-8ee7-4484038d0104", "comment": "", "command": "assertText", "target": "xpath=//nav//a[normalize-space()='Анализ']", "targets": [["xpath=//nav//a[normalize-space()='Анализ']", "xpath"]], "value": "Анализ"},
+        {"id": "e0d75e42-5b01-45fb-8ee7-4484038d0105", "comment": "", "command": "assertText", "target": "xpath=//*[contains(normalize-space(),'PHP функции онлайн')]", "targets": [["xpath=//*[contains(normalize-space(),'PHP функции онлайн')]", "xpath"]], "value": "PHP функции онлайн"}
+      ]
+    },
+    {
+      "id": "c03fbe94-cfd5-4e3c-9f45-c98ec5b69002",
+      "name": "UC-02 Навигация",
+      "commands": [
+        {"id": "d676f164-4c61-43a8-bce8-cafe6b4f0201", "comment": "", "command": "open", "target": "/", "targets": [], "value": ""},
+        {"id": "d676f164-4c61-43a8-bce8-cafe6b4f0202", "comment": "", "command": "click", "target": "xpath=//a[contains(@href,'/analyze/') and contains(normalize-space(),'Анализ')]", "targets": [["xpath=//a[contains(@href,'/analyze/') and contains(normalize-space(),'Анализ')]", "xpath"]], "value": ""},
+        {"id": "d676f164-4c61-43a8-bce8-cafe6b4f0203", "comment": "", "command": "waitForElementVisible", "target": "xpath=//*[contains(normalize-space(),'Анализ сайта')]", "targets": [["xpath=//*[contains(normalize-space(),'Анализ сайта')]", "xpath"]], "value": "15000"},
+        {"id": "d676f164-4c61-43a8-bce8-cafe6b4f0204", "comment": "", "command": "open", "target": "/", "targets": [], "value": ""},
+        {"id": "d676f164-4c61-43a8-bce8-cafe6b4f0205", "comment": "", "command": "click", "target": "xpath=//a[contains(@href,'/backlinks/') and contains(normalize-space(),'Обратные ссылки')]", "targets": [["xpath=//a[contains(@href,'/backlinks/') and contains(normalize-space(),'Обратные ссылки')]", "xpath"]], "value": ""},
+        {"id": "d676f164-4c61-43a8-bce8-cafe6b4f0206", "comment": "", "command": "waitForElementVisible", "target": "xpath=//*[contains(normalize-space(),'Обратные ссылки')]", "targets": [["xpath=//*[contains(normalize-space(),'Обратные ссылки')]", "xpath"]], "value": "15000"},
+        {"id": "d676f164-4c61-43a8-bce8-cafe6b4f0207", "comment": "", "command": "open", "target": "/", "targets": [], "value": ""},
+        {"id": "d676f164-4c61-43a8-bce8-cafe6b4f0208", "comment": "", "command": "click", "target": "xpath=//a[contains(@href,'/analyze/poseshchaemost-sajta/') and contains(normalize-space(),'Посещаемость')]", "targets": [["xpath=//a[contains(@href,'/analyze/poseshchaemost-sajta/') and contains(normalize-space(),'Посещаемость')]", "xpath"]], "value": ""},
+        {"id": "d676f164-4c61-43a8-bce8-cafe6b4f0209", "comment": "", "command": "waitForElementVisible", "target": "xpath=//*[contains(normalize-space(),'Посещаемость')]", "targets": [["xpath=//*[contains(normalize-space(),'Посещаемость')]", "xpath"]], "value": "15000"},
+        {"id": "d676f164-4c61-43a8-bce8-cafe6b4f0210", "comment": "", "command": "open", "target": "/", "targets": [], "value": ""},
+        {"id": "d676f164-4c61-43a8-bce8-cafe6b4f0211", "comment": "", "command": "click", "target": "xpath=//a[contains(@href,'/analyze/yandex-iks/') and contains(normalize-space(),'ИКС')]", "targets": [["xpath=//a[contains(@href,'/analyze/yandex-iks/') and contains(normalize-space(),'ИКС')]", "xpath"]], "value": ""},
+        {"id": "d676f164-4c61-43a8-bce8-cafe6b4f0212", "comment": "", "command": "waitForElementVisible", "target": "xpath=//*[contains(normalize-space(),'ИКС')]", "targets": [["xpath=//*[contains(normalize-space(),'ИКС')]", "xpath"]], "value": "15000"}
+      ]
+    },
+    {
+      "id": "34f284ce-8750-4d8c-80aa-3180fd57f003",
+      "name": "UC-03 Captcha boundary",
+      "commands": [
+        {"id": "e26498d6-6f6b-4afe-8c40-cc62f87f0301", "comment": "", "command": "open", "target": "/", "targets": [], "value": ""},
+        {"id": "e26498d6-6f6b-4afe-8c40-cc62f87f0302", "comment": "", "command": "type", "target": "xpath=//form[contains(@action,'/analyze/')]//input[@type='text' and contains(@placeholder,'урл')]", "targets": [["xpath=//form[contains(@action,'/analyze/')]//input[@type='text' and contains(@placeholder,'урл')]", "xpath"]], "value": "xtool.ru"},
+        {"id": "e26498d6-6f6b-4afe-8c40-cc62f87f0303", "comment": "", "command": "click", "target": "xpath=//form[contains(@action,'/analyze/')]//*[self::button or self::input][normalize-space()='Проверить' or @value='Проверить']", "targets": [["xpath=//form[contains(@action,'/analyze/')]//*[self::button or self::input][normalize-space()='Проверить' or @value='Проверить']", "xpath"]], "value": ""},
+        {"id": "e26498d6-6f6b-4afe-8c40-cc62f87f0304", "comment": "", "command": "waitForElementVisible", "target": "xpath=//form[contains(@action,'/analyze/')]//label[normalize-space()='Решите пример']", "targets": [["xpath=//form[contains(@action,'/analyze/')]//label[normalize-space()='Решите пример']", "xpath"]], "value": "15000"}
+      ]
+    },
+    {
+      "id": "a47ea24f-5a7f-45e8-a16d-b965fa7a3004",
+      "name": "UC-04 Анализ сайта",
+      "commands": [
+        {"id": "f7dd6711-d36a-456d-8303-faf8cabe0401", "comment": "", "command": "open", "target": "/analyze/", "targets": [], "value": ""},
+        {"id": "f7dd6711-d36a-456d-8303-faf8cabe0402", "comment": "", "command": "waitForElementVisible", "target": "xpath=//*[contains(normalize-space(),'Анализ сайта')]", "targets": [["xpath=//*[contains(normalize-space(),'Анализ сайта')]", "xpath"]], "value": "15000"},
+        {"id": "f7dd6711-d36a-456d-8303-faf8cabe0403", "comment": "", "command": "waitForElementVisible", "target": "xpath=//textarea[@name='link-list']", "targets": [["xpath=//textarea[@name='link-list']", "xpath"]], "value": "15000"},
+        {"id": "f7dd6711-d36a-456d-8303-faf8cabe0404", "comment": "", "command": "assertText", "target": "xpath=//*[contains(normalize-space(),'Массовая проверка доступна только зарегистрированным пользователям')]", "targets": [["xpath=//*[contains(normalize-space(),'Массовая проверка доступна только зарегистрированным пользователям')]", "xpath"]], "value": "Массовая проверка доступна только зарегистрированным пользователям"}
+      ]
+    },
+    {
+      "id": "841e16cd-9723-46c2-913f-4ad910596005",
+      "name": "UC-05 Авторизация UI",
+      "commands": [
+        {"id": "b045f7b0-60c7-4c7d-8d7f-3d3c65e80501", "comment": "", "command": "open", "target": "/", "targets": [], "value": ""},
+        {"id": "b045f7b0-60c7-4c7d-8d7f-3d3c65e80502", "comment": "", "command": "click", "target": "xpath=//nav//a[normalize-space()='Вход']", "targets": [["xpath=//nav//a[normalize-space()='Вход']", "xpath"]], "value": ""},
+        {"id": "b045f7b0-60c7-4c7d-8d7f-3d3c65e80503", "comment": "", "command": "waitForElementVisible", "target": "xpath=//div[contains(concat(' ',normalize-space(@class),' '),' modal ') and contains(concat(' ',normalize-space(@class),' '),' show ')]//*[normalize-space()='Авторизация']", "targets": [["xpath=//div[contains(concat(' ',normalize-space(@class),' '),' modal ') and contains(concat(' ',normalize-space(@class),' '),' show ')]//*[normalize-space()='Авторизация']", "xpath"]], "value": "15000"},
+        {"id": "b045f7b0-60c7-4c7d-8d7f-3d3c65e80504", "comment": "", "command": "type", "target": "xpath=//form[contains(@action,'/login/')]//input[@placeholder='Email']", "targets": [["xpath=//form[contains(@action,'/login/')]//input[@placeholder='Email']", "xpath"]], "value": "selenium-negative@example.invalid"},
+        {"id": "b045f7b0-60c7-4c7d-8d7f-3d3c65e80505", "comment": "", "command": "type", "target": "xpath=//form[contains(@action,'/login/')]//input[@placeholder='Пароль']", "targets": [["xpath=//form[contains(@action,'/login/')]//input[@placeholder='Пароль']", "xpath"]], "value": "incorrect-password"},
+        {"id": "b045f7b0-60c7-4c7d-8d7f-3d3c65e80506", "comment": "", "command": "click", "target": "xpath=//form[contains(@action,'/login/')]//button[normalize-space()='Вход']", "targets": [["xpath=//form[contains(@action,'/login/')]//button[normalize-space()='Вход']", "xpath"]], "value": ""}
+      ]
+    },
+    {
+      "id": "82c9f385-76fe-4963-9461-5f85cb189006",
+      "name": "UC-06 Регистрация",
+      "commands": [
+        {"id": "e3b117a2-37c8-4640-9c8f-4f87b58b0601", "comment": "", "command": "open", "target": "/registration/", "targets": [], "value": ""},
+        {"id": "e3b117a2-37c8-4640-9c8f-4f87b58b0602", "comment": "", "command": "waitForElementVisible", "target": "xpath=//*[contains(normalize-space(),'Регистрация в сервисе')]", "targets": [["xpath=//*[contains(normalize-space(),'Регистрация в сервисе')]", "xpath"]], "value": "15000"},
+        {"id": "e3b117a2-37c8-4640-9c8f-4f87b58b0603", "comment": "", "command": "type", "target": "xpath=//form[contains(@action,'/registration/')]//input[@placeholder='Ваш email']", "targets": [["xpath=//form[contains(@action,'/registration/')]//input[@placeholder='Ваш email']", "xpath"]], "value": "not-an-email"},
+        {"id": "e3b117a2-37c8-4640-9c8f-4f87b58b0604", "comment": "", "command": "click", "target": "xpath=//form[contains(@action,'/registration/')]//input[@type='checkbox']", "targets": [["xpath=//form[contains(@action,'/registration/')]//input[@type='checkbox']", "xpath"]], "value": ""},
+        {"id": "e3b117a2-37c8-4640-9c8f-4f87b58b0605", "comment": "", "command": "click", "target": "xpath=//form[contains(@action,'/registration/')]//input[@type='submit' and contains(@value,'Регистрация')]", "targets": [["xpath=//form[contains(@action,'/registration/')]//input[@type='submit' and contains(@value,'Регистрация')]", "xpath"]], "value": ""}
+      ]
+    },
+    {
+      "id": "8e99c8c2-b452-4487-9bc8-5c5ef2fd4007",
+      "name": "UC-07 Восстановление",
+      "commands": [
+        {"id": "be9d205d-e1f8-409d-a233-297b440e0701", "comment": "", "command": "open", "target": "/forget/", "targets": [], "value": ""},
+        {"id": "be9d205d-e1f8-409d-a233-297b440e0702", "comment": "", "command": "waitForElementVisible", "target": "xpath=//*[contains(normalize-space(),'Восстановление доступа к личному кабинету')]", "targets": [["xpath=//*[contains(normalize-space(),'Восстановление доступа к личному кабинету')]", "xpath"]], "value": "15000"},
+        {"id": "be9d205d-e1f8-409d-a233-297b440e0703", "comment": "", "command": "type", "target": "xpath=//form[contains(@action,'/forget/')]//input[@placeholder='Введите ваш емайл']", "targets": [["xpath=//form[contains(@action,'/forget/')]//input[@placeholder='Введите ваш емайл']", "xpath"]], "value": "not-an-email"},
+        {"id": "be9d205d-e1f8-409d-a233-297b440e0704", "comment": "", "command": "click", "target": "xpath=//form[contains(@action,'/forget/')]//input[@type='submit' and @value='Напомнить пароль']", "targets": [["xpath=//form[contains(@action,'/forget/')]//input[@type='submit' and @value='Напомнить пароль']", "xpath"]], "value": ""}
+      ]
+    },
+    {
+      "id": "b38cfadc-8608-4669-bcec-1dbe5b93b008",
+      "name": "UC-08 MD5",
+      "commands": [
+        {"id": "aa318c44-6d1f-4cbf-b4c3-ad5f83f90801", "comment": "", "command": "open", "target": "/php-online/md5/", "targets": [], "value": ""},
+        {"id": "aa318c44-6d1f-4cbf-b4c3-ad5f83f90802", "comment": "", "command": "type", "target": "xpath=//form[@data-type='md5' and .//*[contains(normalize-space(),'кодир') or contains(normalize-space(),'Кодир')]]//textarea[@name='data-to-encode']", "targets": [["xpath=//form[@data-type='md5' and .//*[contains(normalize-space(),'кодир') or contains(normalize-space(),'Кодир')]]//textarea[@name='data-to-encode']", "xpath"]], "value": "test"},
+        {"id": "aa318c44-6d1f-4cbf-b4c3-ad5f83f90803", "comment": "", "command": "click", "target": "xpath=//form[@data-type='md5']//*[self::button or self::input][contains(normalize-space(),'Закодировать') or contains(@value,'Закодировать')]", "targets": [["xpath=//form[@data-type='md5']//*[self::button or self::input][contains(normalize-space(),'Закодировать') or contains(@value,'Закодировать')]", "xpath"]], "value": ""},
+        {"id": "aa318c44-6d1f-4cbf-b4c3-ad5f83f90804", "comment": "", "command": "waitForElementVisible", "target": "xpath=//*[contains(normalize-space(),'098f6bcd4621d373cade4e832627b4f6')]", "targets": [["xpath=//*[contains(normalize-space(),'098f6bcd4621d373cade4e832627b4f6')]", "xpath"]], "value": "15000"}
+      ]
+    },
+    {
+      "id": "d71ff94e-c710-4d47-9775-a8ad6d588009",
+      "name": "UC-09 Base64",
+      "commands": [
+        {"id": "d0162010-d52d-4330-b1e5-033d38e50901", "comment": "", "command": "open", "target": "/php-online/base64/", "targets": [], "value": ""},
+        {"id": "d0162010-d52d-4330-b1e5-033d38e50902", "comment": "", "command": "type", "target": "xpath=//form[@data-type='base64' and .//*[contains(normalize-space(),'кодир') or contains(normalize-space(),'Кодир')]]//textarea[@name='data-to-encode']", "targets": [["xpath=//form[@data-type='base64' and .//*[contains(normalize-space(),'кодир') or contains(normalize-space(),'Кодир')]]//textarea[@name='data-to-encode']", "xpath"]], "value": "Привет"},
+        {"id": "d0162010-d52d-4330-b1e5-033d38e50903", "comment": "", "command": "click", "target": "xpath=//form[@data-type='base64']//*[self::button or self::input][contains(normalize-space(),'Закодировать') or contains(@value,'Закодировать')]", "targets": [["xpath=//form[@data-type='base64']//*[self::button or self::input][contains(normalize-space(),'Закодировать') or contains(@value,'Закодировать')]", "xpath"]], "value": ""},
+        {"id": "d0162010-d52d-4330-b1e5-033d38e50904", "comment": "", "command": "waitForElementVisible", "target": "xpath=//form[@data-type='base64' and .//*[contains(normalize-space(),'декодир')]]//textarea[@name='data-to-decode']", "targets": [["xpath=//form[@data-type='base64' and .//*[contains(normalize-space(),'декодир')]]//textarea[@name='data-to-decode']", "xpath"]], "value": "15000"},
+        {"id": "d0162010-d52d-4330-b1e5-033d38e50905", "comment": "", "command": "click", "target": "xpath=//form[@data-type='base64']//*[self::button or self::input][contains(normalize-space(),'Декодировать') or contains(@value,'Декодировать')]", "targets": [["xpath=//form[@data-type='base64']//*[self::button or self::input][contains(normalize-space(),'Декодировать') or contains(@value,'Декодировать')]", "xpath"]], "value": ""}
+      ]
+    },
+    {
+      "id": "862d1867-7155-4bfd-a149-20120b075010",
+      "name": "UC-10 JSON",
+      "commands": [
+        {"id": "a34f4c0a-582b-43bc-8444-7c5ba3f21001", "comment": "", "command": "open", "target": "/php-online/json_encode/", "targets": [], "value": ""},
+        {"id": "a34f4c0a-582b-43bc-8444-7c5ba3f21002", "comment": "", "command": "type", "target": "xpath=//form[@data-type='json' and .//*[contains(normalize-space(),'Кодир') or contains(normalize-space(),'кодир')]]//textarea[@name='data-to-encode']", "targets": [["xpath=//form[@data-type='json' and .//*[contains(normalize-space(),'Кодир') or contains(normalize-space(),'кодир')]]//textarea[@name='data-to-encode']", "xpath"]], "value": "Привет"},
+        {"id": "a34f4c0a-582b-43bc-8444-7c5ba3f21003", "comment": "", "command": "click", "target": "xpath=//form[@data-type='json']//*[self::button or self::input][contains(normalize-space(),'Кодировать') or contains(@value,'Кодировать')]", "targets": [["xpath=//form[@data-type='json']//*[self::button or self::input][contains(normalize-space(),'Кодировать') or contains(@value,'Кодировать')]", "xpath"]], "value": ""},
+        {"id": "a34f4c0a-582b-43bc-8444-7c5ba3f21004", "comment": "", "command": "waitForElementVisible", "target": "xpath=//*[contains(normalize-space(),'\"Привет\"')]", "targets": [["xpath=//*[contains(normalize-space(),'\"Привет\"')]", "xpath"]], "value": "15000"},
+        {"id": "a34f4c0a-582b-43bc-8444-7c5ba3f21005", "comment": "", "command": "open", "target": "/php-online/json_decode/", "targets": [], "value": ""},
+        {"id": "a34f4c0a-582b-43bc-8444-7c5ba3f21006", "comment": "", "command": "type", "target": "xpath=//form[@data-type='json' and .//*[contains(normalize-space(),'Форматировать')]]//textarea[@name='data-to-decode']", "targets": [["xpath=//form[@data-type='json' and .//*[contains(normalize-space(),'Форматировать')]]//textarea[@name='data-to-decode']", "xpath"]], "value": "{\"name\":\"Иван\",\"age\":30}"},
+        {"id": "a34f4c0a-582b-43bc-8444-7c5ba3f21007", "comment": "", "command": "click", "target": "xpath=//form[@data-type='json']//*[self::button or self::input][contains(normalize-space(),'Форматировать') or contains(@value,'Форматировать')]", "targets": [["xpath=//form[@data-type='json']//*[self::button or self::input][contains(normalize-space(),'Форматировать') or contains(@value,'Форматировать')]", "xpath"]], "value": ""},
+        {"id": "a34f4c0a-582b-43bc-8444-7c5ba3f21008", "comment": "", "command": "waitForElementVisible", "target": "xpath=//*[contains(normalize-space(),'Иван')]", "targets": [["xpath=//*[contains(normalize-space(),'Иван')]", "xpath"]], "value": "15000"}
+      ]
+    }
+  ],
+  "suites": [
+    {
+      "id": "5b2e22ef-947b-4d43-a905-6c03b86c68f0",
+      "name": "XTool public XPath coverage",
+      "persistSession": false,
+      "parallel": false,
+      "timeout": 300,
+      "tests": [
+        "f2d44cb6-d3a9-47f6-8f9c-bc44fa3dc101",
+        "c03fbe94-cfd5-4e3c-9f45-c98ec5b69002",
+        "34f284ce-8750-4d8c-80aa-3180fd57f003",
+        "a47ea24f-5a7f-45e8-a16d-b965fa7a3004",
+        "841e16cd-9723-46c2-913f-4ad910596005",
+        "82c9f385-76fe-4963-9461-5f85cb189006",
+        "8e99c8c2-b452-4487-9bc8-5c5ef2fd4007",
+        "b38cfadc-8608-4669-bcec-1dbe5b93b008",
+        "d71ff94e-c710-4d47-9775-a8ad6d588009",
+        "862d1867-7155-4bfd-a149-20120b075010"
+      ]
+    }
+  ],
+  "urls": ["https://xtool.ru/"],
+  "plugins": []
+}
